@@ -5,4 +5,4 @@
 2. Add the public key  to your GitHub account
    - `Top Right GitHub Menu` > `Settings` > `SSH and GPG Keys` > `New SSH key`
 4. In terminal, enter:
-   - `git clone git@github.com:chromium/content_analysis_sdk.git c:\src\content_analysis_sdk --config core.sshCommand="ssh -i c:\Users\<username>\.ssh\id_rsa"`
+   - `git clone git@github.com:chromium/content_analysis_sdk.git c:\src\content_analysis_sdk --config core.sshCommand="ssh -i c:\\Users\\<username>\\.ssh\\id_rsa"`
