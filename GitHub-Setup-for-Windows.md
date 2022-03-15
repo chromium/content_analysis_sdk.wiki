@@ -1,5 +1,5 @@
 # Create an SSH Key for your Machine
-Run `ssg-keygen` and follow the instructions.
+Run `ssh-keygen` and follow the instructions.
 - It should setup a public/private key pair
 - Private: `c:\Users\<username>\.ssh\id_rsa`
 - Public: `c:\Users\<username>\.ssh\id_rsa.pub`
