@@ -19,3 +19,4 @@ following into `.vscode/settings.json`:
     "cmake.generator": "Visual Studio 17 2022"
 }
 ```
+For the `cmake.generator` field, pick from the [supported cmake generators](https://cmake.org/cmake/help/latest/manual/cmake-generators.7.html#visual-studio-generators)
