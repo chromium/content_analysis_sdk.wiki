@@ -11,7 +11,7 @@ following into `.vscode/settings.json`:
 }
 ```
 
-**Windows*
+**Windows**
 ```
 {
     "cmake.sourceDirectory": "${workspaceFolder}/demo",
