@@ -3,7 +3,7 @@ Install the C++ and CMake extensions for VSCode.
 To support linting and building from VSCode, enter the
 following into `.vscode/settings.json`:
 
-**Linux**
+# Linux
 ```
 {
     "cmake.sourceDirectory": "${workspaceFolder}/demo",
@@ -11,7 +11,7 @@ following into `.vscode/settings.json`:
 }
 ```
 
-**Windows**
+# Windows
 ```
 {
     "cmake.sourceDirectory": "${workspaceFolder}/demo",
