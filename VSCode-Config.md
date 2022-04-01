@@ -6,16 +6,16 @@ following into `.vscode/settings.json`:
 # Linux
 ```
 {
-    "cmake.sourceDirectory": "${workspaceFolder}/demo",
-    "cmake.buildDirectory": "${workspaceFolder}/demo/build"
+    "cmake.sourceDirectory": "${workspaceFolder}",
+    "cmake.buildDirectory": "${workspaceFolder}/build"
 }
 ```
 
 # Windows
 ```
 {
-    "cmake.sourceDirectory": "${workspaceFolder}/demo",
-    "cmake.buildDirectory": "${workspaceFolder}/demo/build",
+    "cmake.sourceDirectory": "${workspaceFolder}",
+    "cmake.buildDirectory": "${workspaceFolder}/build",
     "cmake.generator": "Visual Studio 17 2022"
 }
 ```
